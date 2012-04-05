@@ -2,7 +2,7 @@
 
 # Introduction
 
-As outlined in the [[Joining and Hello World|FirstSteps]] introduction, this game is client/server based. Players connect to the Server using [[a telnet client|GamePlaying]]. Once connected the player can join the game. Each player has his own Lua Environment. The Program running in each players environment controls movement and action of the creatures.
+As outlined in the [[Joining and Hello World|FirstSteps]] introduction, this game is client/server based. Players connect to the Server using [[a telnet client|GamePlaying]]. Once connected the player can join the game. Each player has his own [[Lua Environment|LuaEnvironment]]. The Program running in each players environment controls movement and action of the creatures.
 
  Documentation is not finished. Feel free to visit [[the channel #infon on irc.freenode.net|Contact]] if you need help ... or want to help writing more docs :-)
 
