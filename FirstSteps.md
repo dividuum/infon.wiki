@@ -145,4 +145,4 @@ This short tutorial explained how you:
 - connect using the graphical client
 - upload your code
 
-Now its time to code some more SimpleBots.
+Now its time to code some more [[simple bots|SimpleBots]].

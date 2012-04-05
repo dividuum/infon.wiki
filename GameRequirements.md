@@ -3,7 +3,7 @@
 # Playing
 
 - Telnet Interface:
-- Any Telnet Client. See GamePlaying.
+- Any Telnet Client. See [[how to play|GamePlaying]].
 
 - Graphical Client:
 - Windows: tested on 2000, XP, Vista

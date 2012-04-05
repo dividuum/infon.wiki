@@ -1,6 +1,6 @@
 # Playing a game
 
-Use any telnet client to connect to a running server. See FirstSteps for an Introduction.
+Use any telnet client to connect to a running server. See [[FirstSteps]] for an Introduction.
 
 ### Any Unix Telnet
 

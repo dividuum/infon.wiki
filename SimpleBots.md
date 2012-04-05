@@ -2,7 +2,7 @@
 
 # Simple Bot Programming
 
-Now that you have mastered your FirstSteps, its time for more programming examples. Since you'll do your programming in [Lua](http://www.lua.org), be sure to open the [Programming in Lua](http://www.lua.org/pil/) online book and the [Lua 5.1 Reference Manual](http://www.lua.org/manual/5.1/), since the following introduction will not explain the Lua language, only its use within the game.
+Now that you have mastered your [[first steps|FirstSteps]], its time for more programming examples. Since you'll do your programming in [Lua](http://www.lua.org), be sure to open the [Programming in Lua](http://www.lua.org/pil/) online book and the [Lua 5.1 Reference Manual](http://www.lua.org/manual/5.1/), since the following introduction will not explain the Lua language, only its use within the game.
 
 ## The more advanced Hello Bot
 
