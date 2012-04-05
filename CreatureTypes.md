@@ -21,6 +21,7 @@ Every new bot starts at type 0. The abilities of the different bot types are lis
 ### type 1:
 
 ![](http://infon.dividuum.de/d/type1.png)
+
 - slowest bot type: 400 units / second
 - can hold 20.000 units of food
 - 20.000 hitpoints
@@ -34,6 +35,7 @@ Every new bot starts at type 0. The abilities of the different bot types are lis
 ### type 2:
 
 ![](http://infon.dividuum.de/d/type2.png)
+
 - fastest bot type (800 units / second) and also able to fly (over water and also over walls)
 - can hold 5.000 units of food
 - 5.000 hitpoints
