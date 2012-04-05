@@ -6,9 +6,7 @@ Every new bot starts at type 0. The abilities of the different bot types are lis
 
 ### type 0:
 
-http://infon.dividuum.de/d/type0.png
-
-- slower than type 2 but faster than type 1. Their speed depends on their health. So if they are nearly dead, they're already slower than type 1. Exact speed is (200 + healthpoints / 16) units / second
+![- slower than type 2 but faster than type 1. Their speed depends on their health. So if they are nearly dead, they're already slower than type 1. Exact speed is (200 + healthpoints / 16) units / second
 - can hold 10.000 units of food
 - 10.000 hitpoints
 - can attack type 2 from a distance of 768 units.
@@ -20,7 +18,7 @@ http://infon.dividuum.de/d/type0.png
 
 ### type 1:
 
-http://infon.dividuum.de/d/type1.png
+![](](http://infon.dividuum.de/d/type0.png))(http://infon.dividuum.de/d/type1.png)
 - slowest bot type: 400 units / second
 - can hold 20.000 units of food
 - 20.000 hitpoints
@@ -33,7 +31,7 @@ http://infon.dividuum.de/d/type1.png
 
 ### type 2:
 
-http://infon.dividuum.de/d/type2.png
+![](http://infon.dividuum.de/d/type2.png)
 - fastest bot type (800 units / second) and also able to fly (over water and also over walls)
 - can hold 5.000 units of food
 - 5.000 hitpoints

@@ -29,7 +29,7 @@ This code loops ten times and executes the `self:wait_for_next_round` function. 
 
 Each round lasts 100ms. The above loop therefore waits 1 second (10 `*` 100ms) and finally executes `self:suicide`.
 
-Both `self:wait_for_next_round` and `self:suicide` are defined in [oo.lua](http://code.google.com/p/infon/source/browse/trunk/api/oo.lua) (the [Highlevel API](CreatureHighLevelAPI)). There you can find the following definition of the `suicide` function which gets executed by calling `self:suicide`:
+Both `self:wait_for_next_round` and `self:suicide` are defined in [oo.lua](https://github.com/dividuum/infon/blob/master/api/oo.lua) (the [Highlevel API](CreatureHighLevelAPI)). There you can find the following definition of the `suicide` function which gets executed by calling `self:suicide`:
 
     function Creature:suicide()
         suicide(self.id)
@@ -55,11 +55,9 @@ Lets upload a code that lets your creatures walk to random locations. Upload the
 
 The function `world_size` returns 4 values: The coordinates limiting the world. Lets have a look at the following image:
 
-http://infon.dividuum.de/d/coordinates.png
+![In the upper left corner are four coordinates (0,0 255,0 255,0 and 255,255). These are the minimum and maximum coordinates of the most upper left tile. One tile is always 256x256 in size. x and y increase right and downwards. Lets see what `world_size` returns by using the lua shell within the game. Type *l* (that's a lowercase *L*) to enter it.
 
-In the upper left corner are four coordinates (0,0 255,0 255,0 and 255,255). These are the minimum and maximum coordinates of the most upper left tile. One tile is always 256x256 in size. x and y increase right and downwards. Lets see what `world_size` returns by using the lua shell within the game. Type **l** (that's a lowercase **L**) to enter it.
-
-Type `print(world_size())` to execute the `world_size` function the game provides you. Finally hit **<enter>** to leave the lua shell.
+Type `print(world_size())` to execute the `world_size` function the game provides you. Finally hit *<enter>* to leave the lua shell.
 
     > l
     lua(250)> print(world_size())
@@ -69,7 +67,7 @@ Type `print(world_size())` to execute the `world_size` function the game provide
 
 As you can see the top left coordinate is 256,256, since the border tiles are never walkable. We then use `math.random`, which is a function Lua provides to get a random value for both x and y. Then we pass the se values to `self:set_path`. This function sets the target for all movements. It returns a boolean indicating whether the coordinate passed is reachable. We therefore repeat setting random targets until one of them is reachable.
 
-Having set a target, we can now tell our creature to actually move to that target. We use the `begin_walk_path` function for that. `begin_walk_path` is a [Highlevel function](CreatureHighLevelAPI) defined in [oo.lua](http://code.google.com/p/infon/source/browse/trunk/api/oo.lua). Lets see what is does:
+Having set a target, we can now tell our creature to actually move to that target. We use the `begin_walk_path` function for that. `begin_walk_path` is a [CreatureHighLevelAPI Highlevel function](](http://infon.dividuum.de/d/coordinates.png)) defined in [oo.lua](https://github.com/dividuum/infon/blob/master/api/oo.lua). Lets see what is does:
 
     function Creature:begin_walk_path ()
         return set_state(self.id, CREATURE_WALK)

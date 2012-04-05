@@ -22,9 +22,7 @@ This is the API the game provides you.
 
   none
 
-http://infon.dividuum.de/hr.gif
-
-## suicide
+![## suicide
 
   Kills a creature. 1/3 of creatures food will be placed on the current tile. You lose 40 points.
 
@@ -40,7 +38,7 @@ http://infon.dividuum.de/hr.gif
 
   none
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## set_path
 
@@ -60,9 +58,7 @@ http://infon.dividuum.de/hr.gif
 
 - ok - boolean, indicating whether target could be set
 
-http://infon.dividuum.de/hr.gif
-
-## get_pos
+![## get_pos
 
   Gets coodinate of a creature.
 
@@ -79,7 +75,7 @@ http://infon.dividuum.de/hr.gif
 - x - X coordinate
 - y - Y coordinate
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## get_state
 
@@ -97,9 +93,7 @@ http://infon.dividuum.de/hr.gif
 
 - state - state of the creature. See ''set_state'' for details
 
-http://infon.dividuum.de/hr.gif
-
-## set_state
+![## set_state
 
   Sets the state of a creature.
 
@@ -129,7 +123,7 @@ http://infon.dividuum.de/hr.gif
 
 - ok - true, if state change is possible. false otherwise.
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## set_target
 
@@ -148,9 +142,7 @@ http://infon.dividuum.de/hr.gif
 
 - ok - true is possible, false otherwise
 
-http://infon.dividuum.de/hr.gif
-
-## set_convert
+![## set_convert
 
   Sets the type of the conversion state.
 
@@ -167,7 +159,7 @@ http://infon.dividuum.de/hr.gif
 
 - ok - true is possible, false otherwise
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## get_nearest_enemy
 
@@ -189,9 +181,7 @@ http://infon.dividuum.de/hr.gif
 - playernum - player number
 - dist - linear distance
 
-http://infon.dividuum.de/hr.gif
-
-## get_type
+![## get_type
 
   Returns the type of a creature.
 
@@ -207,7 +197,7 @@ http://infon.dividuum.de/hr.gif
 
 - type - type
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## get_food
 
@@ -225,9 +215,7 @@ http://infon.dividuum.de/hr.gif
 
 - food - food amount
 
-http://infon.dividuum.de/hr.gif
-
-## get_health
+![## get_health
 
   Returns the health value of a creature.
 
@@ -243,7 +231,7 @@ http://infon.dividuum.de/hr.gif
 
 - health - Health (0-100)
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## get_speed
 
@@ -261,9 +249,7 @@ http://infon.dividuum.de/hr.gif
 
 - speed - speed in Units/sec.
 
-http://infon.dividuum.de/hr.gif
-
-## get_tile_food
+![## get_tile_food
 
   Returns the amount of food available on a creatures tile.
 
@@ -279,7 +265,7 @@ http://infon.dividuum.de/hr.gif
 
 - food - food available
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## get_max_food
 
@@ -297,9 +283,7 @@ http://infon.dividuum.de/hr.gif
 
 - food - maximum amount of food the creature can store
 
-http://infon.dividuum.de/hr.gif
-
-## get_distance
+![## get_distance
 
   Returns the distance between creatures.
 
@@ -316,7 +300,7 @@ http://infon.dividuum.de/hr.gif
 
 - dist - linear distance (may change to actual walk distance)
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## set_message
 
@@ -335,9 +319,7 @@ http://infon.dividuum.de/hr.gif
 
   none
 
-http://infon.dividuum.de/hr.gif
-
-# Misc Functions
+![# Misc Functions
 
 ## world_size
 
@@ -358,7 +340,7 @@ http://infon.dividuum.de/hr.gif
 - x2 - bottom right X
 - y2 - bottom right Y
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## game_time
 
@@ -376,9 +358,7 @@ http://infon.dividuum.de/hr.gif
 
 - time - time since start of game in msec.
 
-http://infon.dividuum.de/hr.gif
-
-## get_koth_pos
+![## get_koth_pos
 
   Returns the center coordinate of the King-of-the-Hill tile.
 
@@ -395,7 +375,7 @@ http://infon.dividuum.de/hr.gif
 - x - X coordinate
 - y - Y coordinate
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## creature_exists
 
@@ -413,9 +393,7 @@ http://infon.dividuum.de/hr.gif
 
 - flag - bool indicating existence
 
-http://infon.dividuum.de/hr.gif
-
-## creature_player
+![## creature_player
 
   Returns the creature player number.
 
@@ -431,7 +409,7 @@ http://infon.dividuum.de/hr.gif
 
 - playernumber or nil, if creature doesn't exist
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## player_exists
 
@@ -449,9 +427,7 @@ http://infon.dividuum.de/hr.gif
 
 - flag - bool indicating existence
 
-http://infon.dividuum.de/hr.gif
-
-## king_player
+![## king_player
 
   Returns the current king player.
 
@@ -467,7 +443,7 @@ http://infon.dividuum.de/hr.gif
 
 - player_id - id of the king :)
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## player_score
 
@@ -485,9 +461,7 @@ http://infon.dividuum.de/hr.gif
 
 - score - Score
 
-http://infon.dividuum.de/hr.gif
-
-## get_cpu_usage
+![## get_cpu_usage
 
   Returns a players cpu usage.
 
@@ -503,7 +477,7 @@ http://infon.dividuum.de/hr.gif
 
 - usage - 0 - 100
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 # Predefined Variables
 

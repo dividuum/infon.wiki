@@ -29,4 +29,4 @@
 - [Infon Release Announcement](http://entropia.de/wiki/Kampf_um_Resourcen._Programmieren_von_Gewusel)
 - ~ 15 Spieler
 
-http://infon.dividuum.de/d/gpn.jpg
+![](http://infon.dividuum.de/d/gpn.jpg)

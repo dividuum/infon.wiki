@@ -2,13 +2,13 @@
 
 # The Lua Environment
 
-Each player has his own Lua environment. Upon joining, the file [api/oo.lua](http://code.google.com/p/infon/source/browse/trunk/api/oo.lua) (the [Object orientated Highlevel API](CreatureHighLevelAPI)) is loaded. Afterwards [api/oo-default.lua](http://infon.googlecode.com/svn/trunk/api/oo-default.lua) is loaded.
- Your own !BotCode should be based on [api/oo-default.lua](http://code.google.com/p/infon/source/browse/trunk/api/oo-default.lua).
+Each player has his own Lua environment. Upon joining, the file [api/oo.lua](https://github.com/dividuum/infon/blob/master/api/oo.lua) (the [Object orientated Highlevel API](CreatureHighLevelAPI)) is loaded. Afterwards [api/oo-default.lua](http://infon.googlecode.com/svn/trunk/api/oo-default.lua) is loaded.
+ Your own !BotCode should be based on [api/oo-default.lua](https://github.com/dividuum/infon/blob/master/api/oo-default.lua).
 
 The server executes each players code 10 times per second by calling the ''player_think'' function defined in [api/oo.lua](http://code.google.com/p/infon/source/browse/trunk/api/oo.lua). This updates a global table called ''creatures'' using tables set by the server and finally executes each creatures ''main'' function within its own lua coroutine. It can be supended using ''wait_for_next_found'' which internally
 yields and suspends executing. Execution is then resumed in the next round. See this graph:
 
-http://infon.dividuum.de/d/infon-calls-scaled.png
+![](http://infon.dividuum.de/d/infon-calls-scaled.png)
 
  1. The infond server calls the function ''player_think'' defined within your VM. ''player_think'' does some management work and finally...
  2. ... calls the main function for each of your creatures. This runs your BotCode.

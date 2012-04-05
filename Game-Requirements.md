@@ -9,7 +9,7 @@
 - Windows: tested on 2000, XP, Vista
 - Linux: tested with various distributions like Debian, Gentoo and so on.
 - Kubuntu edgy (libsdl1.2debian 1.2.10-3ubuntu1, libsdl-gfx1.2-4 2.0.13-2 (ln -s libSDL_gfx.so.4 libSDL_gfx.so.13), libsdl-sge 030809-3ubuntu1, libevent1 1.1a-1)
-- OSX: I don't have a mac. If you want to help porting, feel free to [[Contact|contact me]].
+- OSX: I don't have a mac. If you want to help porting, feel free to [[contact me|Contact]].
 
 - Server: Linux (tested with Gentoo/Debian)
 

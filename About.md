@@ -1,17 +1,15 @@
 # About Page
 
-http://infon.dividuum.de/d/thumb-screenshot.png
+![# About
 
-# About
+[[Program|Creature Programming]] your creatures using the [http://www.lua.org programming language lua](](http://infon.dividuum.de/d/thumb-screenshot.png)). [[Upload your code|Game Playing]] on infon-servers and [[watch your creatures|Game Watching]] fight other players creatures in realtime using the graphical client. It is like corewars on steroids. See FirstSteps for an introduction.
 
-[[Creature Programming|Program]] your creatures using the [programming language lua](http://www.lua.org). [[Game Playing|Upload your code]] on infon-servers and [[Game Watching|watch your creatures]] fight other players creatures in realtime using the graphical client. It is like corewars on steroids. See FirstSteps for an introduction.
-
-- [[Screen Shots|More Screenshots]]
+- [[More Screenshots|Screen Shots]]
 - [[History]]
 
 # Features
 
-- It's a Client/Server based realtime programming game. You'll only need a telnet client to [[Game Playing|play the game]]. To [[Game Watching|see the game]] you'll need the client.
+- It's a Client/Server based realtime programming game. You'll only need a telnet client to [[play the game|Game Playing]]. To [[see the game|Game Watching]] you'll need the client.
 - The game allows you to update your code while playing the game.
 - The Server uses a modified version of the [lua programming language](http://www.lua.org/) for level description, game and user interface logic and as the bot programming language.
 - Demo recording and playback.

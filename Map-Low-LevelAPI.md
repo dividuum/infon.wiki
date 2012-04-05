@@ -25,9 +25,7 @@ These describe what a tile looks like:
 - TILE_GFX_KOTH
 - TILE_GFX_DESERT
 
-http://infon.dividuum.de/hr.gif
-
-## ~~world_dig~~
+![## ~~world_dig~~
 
 obsolete
 
@@ -50,7 +48,7 @@ ok = world_dig(x, y, TILE_PLAIN, TILE_GFX_SNOW_PLAIN)
 
 - boolean : if type and graphics could be set
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## world_set_type
 
@@ -74,9 +72,7 @@ ok = world_set_type(x, y, TILE_PLAIN)
 
 - boolean : if type was set
 
-http://infon.dividuum.de/hr.gif
-
-## world_set_gfx
+![## world_set_gfx
 
 set the type of tile on given coordinates.
 
@@ -96,7 +92,7 @@ ok = world_set_gfx(x, y, TILE_GFX_SNOW_PLAIN)
 
 - boolean : if type could be successfully set
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## world_get_type
 
@@ -117,9 +113,7 @@ type = world_get_type(x,y)
 
 - tile type
 
-http://infon.dividuum.de/hr.gif
-
-## world_get_gfx
+![## world_get_gfx
 
 get the tile graphics type
 
@@ -138,7 +132,7 @@ type = world_get_gfx(x,y)
 
 - tile type
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## world_find_digged
 
@@ -157,9 +151,7 @@ x, y = world_find_digged()
 - x coordinate of found tile
 - y coordinate of found tile
 
-http://infon.dividuum.de/hr.gif
-
-## world_add_food
+![## world_add_food
 
 add amount of food to tile of given coordinates. The amount may be negative.
 
@@ -177,7 +169,7 @@ diff = world_add_food(x,y,1)
 
 - number : difference of food count
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## world_make_border
 
@@ -197,9 +189,7 @@ world_make_border(TILE_GFX_SNOW_BORDER)
 
 - none
 
-http://infon.dividuum.de/hr.gif
-
-## world_fill_all
+![## world_fill_all
 
 fill al tiles with given graphic type
 
@@ -215,7 +205,7 @@ world_fill_all(TILE_GFX_SNOW_PLAIN)
 
 - none
 
-http://infon.dividuum.de/hr.gif
+![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
 
 ## world_tile_center
 
@@ -235,7 +225,7 @@ wx, wy = world_tile_center(x,y)
 - x : world coodinate
 - y : world coodinate
 
-http://infon.dividuum.de/hr.gif
+![](http://infon.dividuum.de/hr.gif)
 
 ## game_time
 
