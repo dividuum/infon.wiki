@@ -4,15 +4,15 @@ Infon Battle Arena is a programming game. You control your creatures using the [
 
 
 - [[About|About]]
-- [[Screenshots|Screen Shots]]
-- [[Requirements|Game Requirements]]
-- [[First Steps]]
+- [[Screenshots|ScreenShots]]
+- [[Requirements|GameRequirements]]
+- [[First steps|FirstSteps]]
 - [[Contact|Contact]]
 
 # Having fun
 
-- [[Programming your creatures|Creature Programming]]
-- [[Watching a running game|Game Watching]].
+- [[Programming your creatures|CreatureProgramming]]
+- [[Watching a running game|GameWatching]].
 
 - Available servers:
 - **infon.dividuum.de:1234**
