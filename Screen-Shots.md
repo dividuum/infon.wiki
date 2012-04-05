@@ -2,9 +2,11 @@
 
 ## The 2D Renderer
 
-![## The 3D Renderer (currently in development)
+![](http://infon.dividuum.de/d/joined.jpg)
 
-![](](http://infon.dividuum.de/d/joined.jpg))(http://infon.dividuum.de/d/infongl.jpg)
+## The 3D Renderer (currently in development)
+
+![](http://infon.dividuum.de/d/infongl.jpg)
 
 ## Older Screenshots
 

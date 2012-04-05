@@ -18,13 +18,17 @@ This is the known graphical output ported to the new API.
 
 A very limited OpenGL Renderer. It is a port of old C++ graphic code I wrote for a (never finished) game 2 years ago. 
 
-![### Lilith Renderer
+![](http://infon.dividuum.de/d/opengl2-small.jpg)
 
-The [https://github.com/dividuum/infon/blob/master/lilith_gui.cpp Lilith Renderer](](http://infon.dividuum.de/d/opengl2-small.jpg)) uses the [Lilith3D Engine](http://www.grinninglizard.com/lilith/) to generate quite nice graphics. The code is not maintained at the moment an will probably not compile with a current lilith release.
+### Lilith Renderer
 
-![### aalib Renderer
+The [Lilith Renderer](https://github.com/dividuum/infon/blob/master/lilith_gui.cpp) uses the [Lilith3D Engine](http://www.grinninglizard.com/lilith/) to generate quite nice graphics. The code is not maintained at the moment an will probably not compile with a current lilith release.
 
-![](](http://infon.dividuum.de/d/opengl3-small.jpg))(http://infon.dividuum.de/d/aalib.png)
+![](http://infon.dividuum.de/d/opengl3-small.jpg)
+
+### aalib Renderer
+
+![](http://infon.dividuum.de/d/aalib.png)
 
 ### Cube 2 Engine Renderer
 

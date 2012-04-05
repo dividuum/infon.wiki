@@ -6,7 +6,9 @@ To play the game, you must first connect to a game server. We'll use the server 
 **infon.dividuum.de** in this tutorial. To connect to a game server you can use any telnet 
 client. We'll use putty here. [Download putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html), execute it and set the **Host Name** to **infon.dividuum.de**, **Protocol** to **Telnet** and **Port** to **1234**. Then hit **Open**:
 
-![The game server will greet you. Press *enter* to get into the main screen:
+![](http://infon.dividuum.de/d/putty.jpg)
+
+The game server will greet you. Press **enter** to get into the main screen:
 
     
     Press <enter> 
@@ -31,29 +33,71 @@ client. We'll use putty here. [Download putty](http://www.chiark.greenend.org.uk
     enter '?' for help
     > _
 
-The first thing to do is type *?* to get help:
+The first thing to do is type **?** to get help:
 
-f5290e63b8beedc9578beb33149b3a34
+    > ?
+    -------------------------------------------------
+    Infon Battle Arena 215
+    visit http://infon.dividuum.de/ for documentation
+    -------------------------------------------------
+    j - oin game
+    s - how scores
+    q - uit                    use '??' for more help
+    -------------------------------------------------
+    > _
 
-We can then check, if there are other players on the server. Type *s*:
+We can then check, if there are other players on the server. Type **s**:
 
-e667c9dde03cad5a8937cd025c029aa6
+    > s
+    Scores | Creatures | Time |     Mem | CPU | #Cl | No | Name
+    -------+-----------+------+---------+-----+-----+----+-------------
+        90 |        11 |    7m|   95624 |   0%|   0 |  0 | test
+    -------+-----------+------+---------+-----+-----+----+-------------
+    > _
 
-Hey. There is one player named `test`! Lets join the game by typing *j*. Since you want to create a new player, press *<enter>* at the first prompt. Enter some simple password. It will allow you to reconnect to your player later, if you reconnect to this server.
+Hey. There is one player named `test`! Lets join the game by typing **j**. Since you want to create a new player, press **<enter>** at the first prompt. Enter some simple password. It will allow you to reconnect to your player later, if you reconnect to this server.
 
-3ed000b92bc74a6afb1b6e7c9d5071ce
+    > j
+    ------------------------------
+      0 - test
+    ------------------------------
+    enter <playernum> or press enter for new player: 
+    password for new player: secret
+    joined. player 1 has now 1 client(s)
+    > Creature 33 spawned
+    Creature 34 spawned
+    
+    > _
 
 We are in the game now. 2 creatures were created. They are idling at the moment. When you now disconnect from the server, you can rejoin your just created player within 2 minutes using your password.
 
-Lets enter *?* again to see the available commands again:
+Lets enter **?** again to see the available commands again:
 
-4e1895ef871136d81069c4415ffa1f9e
+    > ?
+    -------------------------------------------------
+    Infon Battle Arena 215
+    visit http://infon.dividuum.de/ for documentation
+    -------------------------------------------------
+    n - ame
+    c - olor
+    p - art game
+    l - ua shell
+    b - atch. enter bunch of lua code
+    r - estart all your creatures
+    i - nformation on your creatures
+    k - ill me
+    s - how scores
+    q - uit                    use '??' for more help
+    -------------------------------------------------
+    > _
 
-Once in the game, we have some more commands. First you should set your player name by typing *n*:
+Once in the game, we have some more commands. First you should set your player name by typing **n**:
 
-42648c941c75255c6a3edb6c5f032ec8
+    > n
+    Player Name: beginner
+    > _
 
-Type *s* to see your new player on the score table:
+Type **s** to see your new player on the score table:
 
     > s
     Scores | Creatures | Time |     Mem | CPU | #Cl | No | Name
@@ -63,11 +107,13 @@ Type *s* to see your new player on the score table:
     -------+-----------+------+---------+-----+-----+----+-------------
     > _
 
-We will now use the graphical client to watch the game (and our 2 creatures!). So [http://code.google.com/p/infon/downloads/list download the client](](http://infon.dividuum.de/d/putty.jpg)) now und unpack it. Next create a shortcut to infon.exe and open the shortcuts properties and append **infon.dividuum.de** to the commandline. This will tell the infon client which server it should connect to:
+We will now use the graphical client to watch the game (and our 2 creatures!). So [download the client](http://code.google.com/p/infon/downloads/list) now und unpack it. Next create a shortcut to infon.exe and open the shortcuts properties and append **infon.dividuum.de** to the commandline. This will tell the infon client which server it should connect to:
 
-![Finally doubleclick the shortcut. The graphical client will connect to the server and display the game:
+![](http://infon.dividuum.de/d/properties.jpg)
 
-![](](http://infon.dividuum.de/d/properties.jpg))(http://infon.dividuum.de/d/joined.jpg)
+Finally doubleclick the shortcut. The graphical client will connect to the server and display the game:
+
+![](http://infon.dividuum.de/d/joined.jpg)
 
 We see the arena including ours and other creatures. At the bottom are two rows showing information on connected players (hey, there is our player **beginner**!) and a scrolling text displaying various messages. 
 

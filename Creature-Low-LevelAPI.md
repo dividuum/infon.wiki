@@ -22,7 +22,9 @@ This is the API the game provides you.
 
   none
 
-![## suicide
+![](http://infon.dividuum.de/hr.gif)
+
+## suicide
 
   Kills a creature. 1/3 of creatures food will be placed on the current tile. You lose 40 points.
 
@@ -38,7 +40,7 @@ This is the API the game provides you.
 
   none
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## set_path
 
@@ -58,7 +60,9 @@ This is the API the game provides you.
 
 - ok - boolean, indicating whether target could be set
 
-![## get_pos
+![](http://infon.dividuum.de/hr.gif)
+
+## get_pos
 
   Gets coodinate of a creature.
 
@@ -75,7 +79,7 @@ This is the API the game provides you.
 - x - X coordinate
 - y - Y coordinate
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## get_state
 
@@ -93,7 +97,9 @@ This is the API the game provides you.
 
 - state - state of the creature. See ''set_state'' for details
 
-![## set_state
+![](http://infon.dividuum.de/hr.gif)
+
+## set_state
 
   Sets the state of a creature.
 
@@ -123,7 +129,7 @@ This is the API the game provides you.
 
 - ok - true, if state change is possible. false otherwise.
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## set_target
 
@@ -142,7 +148,9 @@ This is the API the game provides you.
 
 - ok - true is possible, false otherwise
 
-![## set_convert
+![](http://infon.dividuum.de/hr.gif)
+
+## set_convert
 
   Sets the type of the conversion state.
 
@@ -159,7 +167,7 @@ This is the API the game provides you.
 
 - ok - true is possible, false otherwise
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## get_nearest_enemy
 
@@ -181,7 +189,9 @@ This is the API the game provides you.
 - playernum - player number
 - dist - linear distance
 
-![## get_type
+![](http://infon.dividuum.de/hr.gif)
+
+## get_type
 
   Returns the type of a creature.
 
@@ -197,7 +207,7 @@ This is the API the game provides you.
 
 - type - type
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## get_food
 
@@ -215,7 +225,9 @@ This is the API the game provides you.
 
 - food - food amount
 
-![## get_health
+![](http://infon.dividuum.de/hr.gif)
+
+## get_health
 
   Returns the health value of a creature.
 
@@ -231,7 +243,7 @@ This is the API the game provides you.
 
 - health - Health (0-100)
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## get_speed
 
@@ -249,7 +261,9 @@ This is the API the game provides you.
 
 - speed - speed in Units/sec.
 
-![## get_tile_food
+![](http://infon.dividuum.de/hr.gif)
+
+## get_tile_food
 
   Returns the amount of food available on a creatures tile.
 
@@ -265,7 +279,7 @@ This is the API the game provides you.
 
 - food - food available
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## get_max_food
 
@@ -283,7 +297,9 @@ This is the API the game provides you.
 
 - food - maximum amount of food the creature can store
 
-![## get_distance
+![](http://infon.dividuum.de/hr.gif)
+
+## get_distance
 
   Returns the distance between creatures.
 
@@ -300,7 +316,7 @@ This is the API the game provides you.
 
 - dist - linear distance (may change to actual walk distance)
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## set_message
 
@@ -319,7 +335,9 @@ This is the API the game provides you.
 
   none
 
-![# Misc Functions
+![](http://infon.dividuum.de/hr.gif)
+
+# Misc Functions
 
 ## world_size
 
@@ -340,7 +358,7 @@ This is the API the game provides you.
 - x2 - bottom right X
 - y2 - bottom right Y
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## game_time
 
@@ -358,7 +376,9 @@ This is the API the game provides you.
 
 - time - time since start of game in msec.
 
-![## get_koth_pos
+![](http://infon.dividuum.de/hr.gif)
+
+## get_koth_pos
 
   Returns the center coordinate of the King-of-the-Hill tile.
 
@@ -375,7 +395,7 @@ This is the API the game provides you.
 - x - X coordinate
 - y - Y coordinate
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## creature_exists
 
@@ -393,7 +413,9 @@ This is the API the game provides you.
 
 - flag - bool indicating existence
 
-![## creature_player
+![](http://infon.dividuum.de/hr.gif)
+
+## creature_player
 
   Returns the creature player number.
 
@@ -409,7 +431,7 @@ This is the API the game provides you.
 
 - playernumber or nil, if creature doesn't exist
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## player_exists
 
@@ -427,7 +449,9 @@ This is the API the game provides you.
 
 - flag - bool indicating existence
 
-![## king_player
+![](http://infon.dividuum.de/hr.gif)
+
+## king_player
 
   Returns the current king player.
 
@@ -443,7 +467,7 @@ This is the API the game provides you.
 
 - player_id - id of the king :)
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 ## player_score
 
@@ -461,7 +485,9 @@ This is the API the game provides you.
 
 - score - Score
 
-![## get_cpu_usage
+![](http://infon.dividuum.de/hr.gif)
+
+## get_cpu_usage
 
   Returns a players cpu usage.
 
@@ -477,7 +503,7 @@ This is the API the game provides you.
 
 - usage - 0 - 100
 
-![](](http://infon.dividuum.de/hr.gif))(http://infon.dividuum.de/hr.gif)
+![](http://infon.dividuum.de/hr.gif)
 
 # Predefined Variables
 

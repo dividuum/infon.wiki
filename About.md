@@ -1,8 +1,10 @@
 # About Page
 
-![# About
+![](http://infon.dividuum.de/d/thumb-screenshot.png)
 
-[[Program|Creature Programming]] your creatures using the [http://www.lua.org programming language lua](](http://infon.dividuum.de/d/thumb-screenshot.png)). [[Upload your code|Game Playing]] on infon-servers and [[watch your creatures|Game Watching]] fight other players creatures in realtime using the graphical client. It is like corewars on steroids. See FirstSteps for an introduction.
+# About
+
+[[Program|Creature Programming]] your creatures using the [programming language lua](http://www.lua.org). [[Upload your code|Game Playing]] on infon-servers and [[watch your creatures|Game Watching]] fight other players creatures in realtime using the graphical client. It is like corewars on steroids. See FirstSteps for an introduction.
 
 - [[More Screenshots|Screen Shots]]
 - [[History]]
