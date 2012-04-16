@@ -14,10 +14,6 @@ Infon Battle Arena is a programming game. You control your creatures using the [
 - [[Programming your creatures|CreatureProgramming]]
 - [[Watching a running game|GameWatching]].
 
-- Available servers:
-- **infon.dividuum.de:1234**
-- **infon.c3pb.de:1234** (powered by [Chaos Paderborn](http://www.chaos-paderborn.de/))
-
 # Contribute
 
 - [[Events]]
