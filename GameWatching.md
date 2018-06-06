@@ -2,7 +2,7 @@
 
 ### Using Linux
 
-Start ''infon <servername>''.
+Start ''infon &lt;servername&gt;''.
 
 ### Using Windows
 
